@@ -1,0 +1,1 @@
+export default function AgentPanel(){return <main className="page"><div className="eyebrow">OPERATIONS</div><h1>Agent panel</h1><p className="muted">Status updates and hub operations will appear here.</p><section className="panel"><h2>Delivery desk</h2><p>Parcel status tools are ready for your next delivery update.</p></section></main>}
